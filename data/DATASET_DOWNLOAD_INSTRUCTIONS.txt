@@ -1,0 +1,8 @@
+Download the exact CSV from:
+https://raw.githubusercontent.com/SrivastavaKhushboo/Loan-Eligibilty-Prediction/main/dataset.csv
+
+Save it in this folder as:
+loan_approval_dataset.csv
+
+Expected dataset: 614 labelled records and 13 columns.
+The application will not run until this file is present.
